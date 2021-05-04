@@ -14,4 +14,9 @@ However, the password and username are user set, and no factors like an email, c
 
 ## Ethical
 
-allowing people to write what they want???
+Ethics are an important part of this website. 
+
+## Accessibility
+
+The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now). This is to ensure that everyone can access the website, no matter what device you are on. This is very important, especially in modern times, as a lot of people would use a phone to access a website as opposed to a laptop or a computer.
+ People who have some degree of colourblindness may be affected when viewing a website, so I minimalized the effect that colours have on my website. This 
