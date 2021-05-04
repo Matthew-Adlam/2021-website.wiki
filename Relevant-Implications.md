@@ -20,5 +20,5 @@ People who have some degree of colourblindness may be affected when viewing a we
 
 ## Functionality
 
-I have tested my website on multiple browsers, and there appears to be very minimal to no difference in performance, with Chrome being the best, but by an insignificant margin. I have tested for bugs and glitches, and I have not found any. There have been a few, that I have found, but that I have fixed, which a few of them will be highlighted on the Changes page.
+I have tested my website on multiple browsers, and there appears to be very minimal to no difference in performance, with Chrome being the best, but by an insignificant margin. I have tested for bugs and glitches, and I have not found any. There have been a few, that I have found, but that I have fixed, which a few of them will be highlighted on the [Changes](https://github.com/Matthew-Adlam/2021-website/wiki/Changes) page.
 The [audits](https://github.com/Matthew-Adlam/2021-website/wiki/Audits) page displays the ratings for this website, which includes performance, best practices, accessibility and SEO, which I think are appropriate.
