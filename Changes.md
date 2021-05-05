@@ -11,3 +11,15 @@ As of 25/04(time of writing) I am developing a reporting and commenting feature,
 ## Adding a search bar
 
 A search bar is always useful, to narrow down the searches for a particular query. This is especially useful if a user knows what book they want to search for, say 'The Hunger Games' and all reviews with The Hunger Games in the title will be displayed. The search bar helps users find what they need quicker, also helping the usability heuristic. 
+
+## Overlapping comments - Bug Fix
+
+As per this screenshot, the comments for a given review overlapped:
+
+![before1](https://user-images.githubusercontent.com/25237716/117216288-9decea00-ae53-11eb-94d5-cd1c4f743da7.JPG)
+
+This is an obvious bug, and needed to be fixed. After too long of trying to fix the problem, I finally found it, by shifting some div elements, as shown below:
+
+![after1](https://user-images.githubusercontent.com/25237716/117216499-fae8a000-ae53-11eb-8f41-d1dc62c997f1.JPG)
+
+This makes it look a lot nicer, and separates everything nicely, in coordination with browse.php aswell.
