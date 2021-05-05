@@ -14,6 +14,9 @@ Some of the changes in this website, some before and after, and some explanation
 [Initial Ideas](https://github.com/Matthew-Adlam/2021-website/wiki/Initial-Ideas)
 Initial Ideas for this webpage.
 
+[Links](https://github.com/Matthew-Adlam/2021-website/wiki/Links)
+Some links related to this website.
+
 [Progress Log](https://github.com/Matthew-Adlam/2021-website/wiki/Progress-Log)
 A rough progress log with rough dates for changes for this website.
 
