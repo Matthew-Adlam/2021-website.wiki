@@ -12,6 +12,10 @@ I developed a reporting and commenting feature, where you can add comments to a 
 
 A search bar is always useful, to narrow down the searches for a particular query. This is especially useful if a user knows what book they want to search for, say 'The Hunger Games' and all reviews with The Hunger Games in the title will be displayed. The search bar helps users find what they need quicker, also helping the usability heuristic, as this makes it easier on the user.
 
+## Logout Glitch
+
+The logout glitch with logout.php and session destroy
+
 ## Overlapping comments - Bug Fix
 
 As per this screenshot, the comments for a given review overlapped:
