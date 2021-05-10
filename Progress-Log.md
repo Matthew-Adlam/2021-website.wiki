@@ -21,3 +21,14 @@ Review page was submitting to the database.
 ## 03/03
 
 Beginning browse.php, and fixing bugs.
+
+## 05/03 
+
+browse.php. This is a page I needed to master, and I got everything to work. It displays all reviews, separately. 
+
+## 10/03
+
+Improvements for styling. This made my page look
+
+## 16/03
+
