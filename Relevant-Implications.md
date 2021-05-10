@@ -12,7 +12,7 @@ Another privacy feature is that you must make a strong password for my website. 
 
 However, the password and username are user set, and no factors like an email, credit card details or a phone number are ever asked for. This means that even in the unlikely scenario of user details being leaked, no real damage will be done to the user.
 
-The htmlspecialchars prevents sql injection (PUT DETAIL)
+_The htmlspecialchars prevents sql injection (PUT DETAIL)_
 
 
 ## Accessibility
