@@ -12,8 +12,9 @@ Another privacy feature is that you must make a strong password for my website. 
 
 However, the password and username are user set, and no factors like an email, credit card details or a phone number are ever asked for. This means that even in the unlikely scenario of user details being leaked, no real damage will be done to the user.
 
-_The htmlspecialchars prevents sql injection (PUT DETAIL)_
+The htmlspecialchars function prevents sql injection. SQL injection is something used by people in a form to inject code into the SQL. This could be javascript, html, etc. This is potentially dangerous for websites, as code could get into the database, or crash the website, or a similar harmful effect. However, I used the htmlspecialchars function to prevent any special characters like ';' or '(' being inputted, which ultimately prevents sql injection. An example of how this is used is shown below:
 
+$variableName = htmlspecialchars(mysqli_real_escape_string($connectionName,$_POST['variableName']));
 
 ## Accessibility
 
