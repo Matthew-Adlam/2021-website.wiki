@@ -4,10 +4,6 @@
 
 This is a bit of a disputed change among users, and I have received negative comments about it. I added it to avoid people being 'lazy' with their passwords, and using very weak passwords such as '1234' or 'password'. However, I believe it is for the greater good, as with it, there is less chance of people with bad intentions getting into other peoples accounts.
 
-## Adding reporting and commenting
-
-I developed a reporting and commenting feature, where you can add comments to a review, and report it if a user deems it inappropriate. However, both reporting and commenting require an account, as my code registers the user that reports/comments. A user that isn't logged in can still view the comments on a review.
-
 ## Adding a search bar
 
 A search bar is always useful, to narrow down the searches for a particular query. This is especially useful if a user knows what book they want to search for, say 'The Hunger Games' and all reviews with The Hunger Games in the title will be displayed. The search bar helps users find what they need quicker, also helping the usability heuristic, as this makes it easier on the user.
@@ -27,3 +23,9 @@ This is an obvious bug, and needed to be fixed. After too long of trying to fix 
 ![after1](https://user-images.githubusercontent.com/25237716/117216499-fae8a000-ae53-11eb-8f41-d1dc62c997f1.JPG)
 
 This makes it look a lot nicer, and separates everything nicely, in coordination with browse.php aswell.
+
+## Adding reporting and commenting
+
+I developed a reporting and commenting feature, where you can add comments to a review, and report it if a user deems it inappropriate. However, both reporting and commenting require an account, as my code registers the user that reports/comments. A user that isn't logged in can still view the comments on a review, but they cannot report or add a comment. Below is an example of a review, with those buttons:
+
+![change2](https://user-images.githubusercontent.com/25237716/117592891-6ac99400-b18e-11eb-80d9-a70a30ef8cb8.JPG)
