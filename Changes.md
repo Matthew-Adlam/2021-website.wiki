@@ -10,7 +10,7 @@ A search bar is always useful, to narrow down the searches for a particular quer
 
 ## Logout Glitch
 
-The logout glitch with logout.php and session destroy was an interesting glitch. How I had the page originally was that I had it redirect you to logout.php with the message "You have been logged out." However, this caused a glitch to actually not log you out. Adding session_start(); before it didn't help either. The solution was redirecting 
+The logout glitch with logout.php and session destroy was an interesting glitch. How I had the page originally was that I had it redirect you to logout.php with the message "You have been logged out." However, this caused a glitch to actually not log you out. Adding session_start(); before it didn't help either. The solution was redirecting you to logout.php, where the session is destroyed, and then redirecting you to login.php. The user doesn't even see the redirect to logout.php, they just see it going back to login.php.
 
 ## Overlapping comments - Bug Fix
 
