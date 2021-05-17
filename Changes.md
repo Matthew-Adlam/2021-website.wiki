@@ -2,7 +2,7 @@
 
 ## Adding Strong Password Checker
 
-This is a bit of a disputed change among users, and I have received some negative comments about it, saying it is too much of a pain to sign up. I added it to avoid people being 'lazy' with their passwords, and using very weak passwords such as '1234' or 'password'. However, I believe it is for the greater good, as with it, there is less chance of people with bad intentions getting into other peoples accounts.
+This is a bit of a disputed change among users, and I have received some negative comments about it, saying it is too much of a pain to sign up. I added it to avoid people being 'lazy' with their passwords, and using very weak passwords such as '1234' or 'password', that are very weak passwords. However, I believe it is for the greater good, as with it, there is less chance of people with bad intentions getting into other peoples accounts.
 
 ![change3](https://user-images.githubusercontent.com/25237716/117612443-5058e000-b1b9-11eb-8993-05e849ac96ed.JPG)
 
@@ -26,7 +26,7 @@ This is an obvious bug, and needed to be fixed. After too long of trying to fix 
 
 ![after1](https://user-images.githubusercontent.com/25237716/117216499-fae8a000-ae53-11eb-8f41-d1dc62c997f1.JPG)
 
-This makes it look a lot nicer, and separates everything nicely, in coordination with browse.php aswell.
+This makes it look a lot nicer, and separates everything nicely, in coordination with browse.php as well.
 
 ## Adding reporting and commenting
 
@@ -36,6 +36,6 @@ I developed a reporting and commenting feature, where you can add comments to a 
 
 ## Random Ordering of reviews on browse.php
 
-I made the reviews on browse.php order randomly, unless the user searches for a specific query. This is so that certain reviews do not stay 'stuck at the bottom' the whole time, they are actually interacted with.
+I made the reviews on browse.php order randomly, unless the user searches for a specific query. This is so that certain reviews do not stay 'stuck at the bottom' the whole time, they are actually interacted with, which makes sure people see all the reviews. The exception to this is when the user searches for a review, which will display the book name, author or genre matching the search query.
 
 ![change5](https://user-images.githubusercontent.com/25237716/117615051-4f29b200-b1bd-11eb-99c9-2f4da9c76ce8.JPG)
