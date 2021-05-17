@@ -39,3 +39,6 @@ I developed a reporting and commenting feature, where you can add comments to a 
 I made the reviews on browse.php order randomly, unless the user searches for a specific query. This is so that certain reviews do not stay 'stuck at the bottom' the whole time, they are actually interacted with, which makes sure people see all the reviews. The exception to this is when the user searches for a review, which will display the book name, author or genre matching the search query.
 
 ![change5](https://user-images.githubusercontent.com/25237716/117615051-4f29b200-b1bd-11eb-99c9-2f4da9c76ce8.JPG)
+
+## Admin 
+
