@@ -18,14 +18,22 @@ $variableName = htmlspecialchars(mysqli_real_escape_string($connectionName,$_POS
 
 ## Accessibility
 
-The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now). This is to ensure that everyone can access the website, no matter what device you are on. This is very important, especially in modern times, as a lot of people would use a phone to access a website as opposed to a laptop or a computer.
-People who have some degree of colourblindness may be affected when viewing a website, so I minimalized the effect that colours have on my website. This is to ensure that those people still have a great viewing experience, and are able to access all parts of the website without being affected significantly.
+The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now, and as of the last 5 years). This is to ensure that everyone can access the website, no matter what device you are on. This is very important, especially in modern times, as a lot of people would use a phone to access a website as opposed to a laptop or a computer.
+People who have some degree of colourblindness may be affected when viewing a website, so I minimalized the effect that colours have on my website. This is to ensure that those people still have a great viewing experience, and are able to access all parts of the website without being affected significantly. All browsers also seem to work fine on my website, and there does not seem to be any bugs or glitches.
 
-## Functionality
+## Functionality and End User
 
 I have tested my website on multiple browsers, and there appears to be very minimal to no difference in performance, with Chrome being the best, but by an insignificant margin. I have tested for bugs and glitches, and I have not found any. There have been a few, that I have found, but that I have fixed, which a few of them will be highlighted on the [changes](https://github.com/Matthew-Adlam/2021-website/wiki/Changes) page.
 The [audits](https://github.com/Matthew-Adlam/2021-website/wiki/Audits) page displays the ratings for this website, which includes performance, best practices, accessibility and SEO, which I think are appropriate.
 
+I have had several users test my website, and I have implemented some of their small suggestions, such as a list of recommended books for the user, and adding shortcuts to log out and navigate the website for users. Overall, they were happy with the website, and felt it had everything that they needed the website to do. 
+
 ## Intellectual Property
 
 Intellectual property includes licensing, trademarks, copyrights etc. On this website, I used some images that were not mine, for the background, the favicon and the images on home.php. Those images were free to use, and I made sure of it by making sure I sorted by the creative commons filter on google images, which shows only images licensed to be free to use. This website also uses the [apache 2.0 license](https://github.com/Matthew-Adlam/2021-website/blob/main/LICENSE), which is a free to use license that legally helps prevent unauthorized copyright.
+
+All text on this website is written by me, or written by the users of this website. 
+
+## Ethical/Social
+
+I do not believe that there is a way that any social group can be misrepresented in this website. 
