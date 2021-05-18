@@ -42,3 +42,5 @@ I made the reviews on browse.php order randomly, unless the user searches for a 
 
 ## Admin 
 
+I implemented an admin feature in my website. This was to comply with the assessment standard, because I did not think an admin feature was necessary, because I can just use phpmyadmin. However, the assessment standard required the admin feature to do something on the website that the regular user could not do. So, I made a feature that the admin can delete reviews.
+
