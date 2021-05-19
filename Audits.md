@@ -1,6 +1,6 @@
 # Audits
 
-I used the lighthouse feature in inspect element to audit some pages on my website, which gives scores. I used it on incognito mode, so my particular device would not affect it. A side note is that these scores could change, as the website changes, but these should be a good representation of the scores. These scores give me an indication of what I have done well, and need to work on in some aspects:
+I used the lighthouse feature in inspect element to audit some pages on my website, which gives scores. I used it on incognito mode, so my particular device would not affect the scores. A side note is that these scores could change, as the website changes, but these should be a good representation of the scores. These scores give me an indication of what I have done well, and need to work on in some aspects:
 
 ### Home Page:
 
