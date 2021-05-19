@@ -8,7 +8,7 @@ This is a bit of a disputed change among users, and I have received some negativ
 
 ## Adding a search bar
 
-A search bar is always useful, to narrow down the searches for a particular query. This is especially useful if a user knows what book they want to search for, say 'The Hunger Games' and all reviews with The Hunger Games in the title will be displayed. The search bar helps users find what they need quicker, also helping the usability heuristic, as this makes it easier on the user.
+A search bar is always useful, to narrow down the searches for a particular query. This is especially useful if a user knows what book they want to search for, say 'The Hunger Games' and all reviews with The Hunger Games in the title will be displayed. The search bar helps users find what they need quicker, also helping the usability heuristic, as this makes it easier on the user. The search bar displays all book names, authors and genres matching the search query.
 
 ![change4](https://user-images.githubusercontent.com/25237716/117612718-c8270a80-b1b9-11eb-9171-3efad13f7b8f.JPG)
 
