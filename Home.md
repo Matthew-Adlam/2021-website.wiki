@@ -17,8 +17,6 @@ Initial Ideas for this webpage.
 [Links](https://github.com/Matthew-Adlam/2021-website/wiki/Links)
 Some links related to this website.
 
-[Progress Log](https://github.com/Matthew-Adlam/2021-website/wiki/Progress-Log)
-A rough progress log with rough dates for changes for this website.
 
 [Relevant Implications](https://github.com/Matthew-Adlam/2021-website/wiki/Relevant-Implications)
 Relevant implications for this website.
