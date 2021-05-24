@@ -42,6 +42,6 @@ I made the reviews on browse.php order randomly, unless the user searches for a 
 
 ## Admin 
 
-I implemented an admin feature in my website. This was to comply with the assessment standard, because I did not think an admin feature was necessary, because I can just use phpmyadmin. However, the assessment standard required the admin feature to do something on the website that the regular user could not do. So, I made a feature that the admin can delete reviews. When the admin logs in, instead of redirecting them to the user home page, they get redirected to the admin page, shown below. The primary purpose of this would be to monitor reviews, looking for inappropriate or offensive reviews. 
+I implemented an admin feature in my website. This was to comply with the assessment standard, because I did not think an admin feature was necessary, because I can just use phpmyadmin. However, the assessment standard required the admin feature to do something on the website that the regular user could not do. So, I made a feature that the admin can delete reviews. When the admin logs in, instead of redirecting them to the user home page, they get redirected to the admin page, shown below. The primary purpose of this would be to monitor reviews, looking for inappropriate or offensive reviews. If the delete button is clicked, the admin will need to press the delete button for that review again, in order to delete it.
 
 ![change6](https://user-images.githubusercontent.com/25237716/118731065-b0701600-b88c-11eb-83d2-1a9061d3c055.JPG)
