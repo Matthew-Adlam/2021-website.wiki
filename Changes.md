@@ -45,3 +45,9 @@ I made the reviews on browse.php order randomly, unless the user searches for a 
 I implemented an admin feature in my website. This was to comply with the assessment standard, because I did not think an admin feature was necessary, because I can just use phpmyadmin. However, the assessment standard required the admin feature to do something on the website that the regular user could not do. So, I made a feature that the admin can delete reviews. When the admin logs in, instead of redirecting them to the user home page, they get redirected to the admin page, shown below. The primary purpose of this would be to monitor reviews, looking for inappropriate or offensive reviews. If the delete button is clicked, the admin will need to press the delete button for that review again, in order to delete it.
 
 ![change6](https://user-images.githubusercontent.com/25237716/118731065-b0701600-b88c-11eb-83d2-1a9061d3c055.JPG)
+
+## Confirm Password
+
+Adding a confirm password was a change that was beneficial for this website. The confirm password does not let the user sign up if their passwords do not match. This is a change that helps to prevent users immediately forgetting their password, or signing up with the wrong password. The user feedback on this change was beneficial, as one user claimed that they nearly signed up with the wrong password(put it in the password slot) but typed it correctly in the confirm password, so without the confirm password, they would have signed up with the wrong password.
+
+![change7](https://user-images.githubusercontent.com/25237716/119577937-aeb7cc80-be0f-11eb-9209-f83549a32b1f.JPG)
