@@ -10,13 +10,15 @@ This makes it a lot harder for people to steal each others passwords, and makes 
 
 Another privacy feature is that you must make a strong password for my website. I considered a 'strong password' one that has at least one number, capital letter, lowercase letter and is at least 8 characters long. This is to ensure that people actually pick a strong password that is less likely to be guessed. I did not require for at least one special character due to keyboard inconsistencies. 
 
-However, the password and username are user set, and no factors like an email, credit card details or a phone number are ever asked for. This means that even in the unlikely scenario of user details being leaked, no real damage will be done to the user, unless they have used their username + password combination on several websites, which is out of my control.
+However, the password and username are user set, and no factors like an email, credit card details or a phone number are ever asked for. This means that even in the unlikely scenario of user details being leaked, no real damage will be done to the user, unless they have used their username + password combination on several websites, which is out of my control. The usernames are user set, so users can choose what username they want, which is why the username is not the security feature here. It assumes the users have common sense and do not leak personal details in their username(beyond about their first name). Also, the hashed password feature prevents the passwords from being retrieved in the event of a breach/leak, as hashing is designed to be one way, so it is very hard to get the passwords.
 
 The htmlspecialchars function prevents sql injection. SQL injection is something used by people in a form to inject code into the SQL. This could be javascript, html, etc. This is potentially dangerous for websites, as code could get into the database, or crash the website, or a similar harmful effect. However, I used the htmlspecialchars function to prevent any special characters like ';' or '(' being inputted, which ultimately prevents sql injection. An example of how this is used is shown below:
 
 $variableName = htmlspecialchars(mysqli_real_escape_string($connectionName,$_POST['variableName']));
 
 This 'cleans' the string, and makes people unable to input SQL code into the $variableName variable. 
+
+The admin feature is protected with sessions and user input. It needs to be protected in this way as some of the admin features could be abused by the average user. Only those users who know the admin login and password can access the admin through signup. Even those people who want to be sneaky and modify the url cannot get in, as users who are not logged into admin will just get redirected to login.php, even if they try change the url to access the admin page.
 
 ## Accessibility
 
