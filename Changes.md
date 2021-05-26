@@ -51,3 +51,14 @@ I implemented an admin feature in my website. This was to comply with the assess
 Adding a confirm password was a change that was beneficial for this website. The confirm password does not let the user sign up if their passwords do not match. This is a change that helps to prevent users immediately forgetting their password, or signing up with the wrong password. The user feedback on this change was beneficial, as one user claimed that they nearly signed up with the wrong password(put it in the password slot) but typed it correctly in the confirm password, so without the confirm password, they would have signed up with the wrong password.
 
 ![change7](https://user-images.githubusercontent.com/25237716/119577937-aeb7cc80-be0f-11eb-9209-f83549a32b1f.JPG)
+
+## User suggested changes
+
+Some changes were suggested by some of the users of my website, some of which I implemented, and I will mention here One user suggested I should change the text on browse.php from 'Search for reviews made by our users!' to 'Search for reviews made by our members!' to give the website a more 'homely' feel. That same user also suggested that I should make a 'recommended books for you' feature on home.php. I did this, using the algorithim that books that people enjoyed would be more likely for other people to enjoy too. An example of this is shown below:
+
+![change8](https://user-images.githubusercontent.com/25237716/119740998-f9e9e200-bed8-11eb-9046-63fb4931be5a.JPG)
+
+Another suggested change by this user was that I specified the rating system on comment.php and review.php, to make the user aware of the rating system. I thought most people would know it, but I implemented the change, because not all users know the widely known rating system.
+
+![change9](https://user-images.githubusercontent.com/25237716/119741261-754b9380-bed9-11eb-84a4-d22e48de40b1.JPG)
+
