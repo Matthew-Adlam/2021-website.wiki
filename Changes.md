@@ -62,3 +62,6 @@ Another suggested change by this user was that I specified the rating system on 
 
 ![change9](https://user-images.githubusercontent.com/25237716/119741261-754b9380-bed9-11eb-84a4-d22e48de40b1.JPG)
 
+Another change suggested by some users was that I added more navigation between pages, eg. I made it easier for people to navigate through the website, with more links back to previous pages. This is a beneficial change, for less experienced users who are less familiar with using websites. A shortcut to log out, and another link to go back to home on review.php were two of the links I added.
+
+![change10](https://user-images.githubusercontent.com/25237716/119750371-4212ff80-beed-11eb-9c28-21cb9c71119f.JPG)
